@@ -1,0 +1,113 @@
+
+.hero img {
+  margin-top: 100px;
+  border-top: 3px solid rgb(255, 0, 0);
+  width: 100%;
+  height: auto;       
+  display: block;
+  border-bottom: 3px solid rgb(255, 0, 0);    
+}
+.plans{
+  padding: 100px;
+  background-color: grey;
+  padding-top: 50px;
+  margin: 0;
+}
+#plantitle{
+  text-align: center;
+  font-weight: 900;
+  color: white;
+  padding: 50px;
+  padding-bottom: 0;
+  background-color: grey;
+  margin: 0;
+}
+
+.price{
+  font-weight: 700;
+  font-size: larger;
+  color: rgb(237, 4, 4);
+}
+
+.normalprice{
+  text-decoration: line-through;
+}
+.contact-dark {
+  background-color: #000;
+}
+
+.contact-form,
+.contact-info {
+  background-color: #111;
+}
+
+.dark-input {
+  background-color: #000;
+  border: 1px solid #333;
+  color: #fff;
+}
+
+.dark-input::placeholder {
+  color: #777;
+}
+
+.dark-input:focus {
+  background-color: #000;
+  color: #fff;
+  border-color: #dc3545;
+  box-shadow: none;
+}
+
+
+.navbar {
+  background-color: #000000 !important;
+  height: 100px;
+}
+
+.navbar .navbar-brand {
+  color: #ff0000 !important;
+  font-style: italic;
+  font-size: 30px !important;
+  font-weight: bolder !important;
+}
+
+
+.navbar .nav-link {
+  color: #fff !important;
+}
+
+
+.navbar .nav-link.active {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+
+.navbar .nav-link:hover {
+  color: #dc3545 !important; 
+}
+
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+#plantitle{
+  border-top: 3px solid red;
+}
+
+#contactus{
+  border-top: 3px solid red;
+  border-bottom: 3px solid red;
+}
+
+.footer{
+  padding: 10px;
+  text-align: center;
+  background-color: #000;
+  color: white;
+}

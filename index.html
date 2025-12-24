@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="./SeeSawLogo.png" rel="icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <title>SeeSawFitness</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg  fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">See Saw Fitness </a>
+        
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#carouselExampleCaptions">Programs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#plantitle">Plans</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contactus">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero section -->
+
+    <section class="hero">
+      <img
+        src="./profile2.webp"
+        alt="Fitness Hero"
+        class="hero-img"
+      />
+    </section>
+
+    <!--Programs-->
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="./dumbells1.webp"
+            class="d-block w-100 carousel-img"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Strength Training</h5>
+            <p>Strength is built one rep at a time</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="./cardio.webp"
+            class="d-block w-100 carousel-img"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cardio</h5>
+            <p>Sweat now, breathe better later</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="./calisthenics1.webp"
+            class="d-block w-100 carousel-img"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Calisthenics</h5>
+            <p>Master your body, master yourself</p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!--plans-->
+    <h1 id="plantitle">Select Your Plan</h1>
+    <section class="plans">
+      <div class="row">
+        <div class="col-sm-6 mb-3 mb-sm-0">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">1 Month Plan</h5>
+              <p class="card-text">New Year Special Offer <br />Get 20% OFF</p>
+              <p class="price">Rs.1600 only</p>
+              <p class="normalprice">Rs.2000</p>
+              <a href="#" class="btn btn-primary">Subscribe Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">1 Year Plan</h5>
+              <p class="card-text">Join With 1 Year Plan <br />Get 25% OFF</p>
+              <p class="price">Rs.18000 only</p>
+              <p class="normalprice">Rs.24000</p>
+              <a href="#" class="btn btn-primary">Subscribe Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Get in touch-->
+    <section id="contactus" class="contact-dark py-5">
+      <div class="container">
+        <!-- Heading -->
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-white">CONTACT US</h2>
+          <p class="text-secondary">Start your fitness journey today</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Contact Form -->
+          <div class="col-lg-6">
+            <form class="p-4 rounded contact-form">
+              <div class="mb-3">
+                <label class="form-label text-white">Full Name</label>
+                <input
+                  type="text"
+                  class="form-control dark-input"
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label text-white">Email Address</label>
+                <input
+                  type="email"
+                  class="form-control dark-input"
+                  placeholder="Your email"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label text-white">Message</label>
+                <textarea
+                  class="form-control dark-input"
+                  rows="4"
+                  placeholder="Your message"
+                ></textarea>
+              </div>
+
+              <button class="btn btn-danger w-100 fw-bold">SEND MESSAGE</button>
+            </form>
+          </div>
+          <!-- Contact Info -->
+          <div class="col-lg-6">
+            <div class="p-4 rounded contact-info h-100">
+              <h4 class="fw-bold text-white mb-4">GYM DETAILS</h4>
+
+              <p class="text-secondary mb-3">
+                📍 Gandhidas padi, Vengara, Malappuram
+              </p>
+              <p class="text-secondary mb-3">📞 +91 9847150345</p>
+              <p class="text-secondary mb-3">✉ seesawfitnessvga@gmail.com</p>
+              <p class="text-secondary">⏰ Mon – Sat : 5 AM – 10 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>©️ 2025 See Saw Fitness. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
